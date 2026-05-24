@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dataset（需自行下載，不納入 repo）
+CCSN_v2/
+
+# Model checkpoints（檔案過大，執行後自動產生）
+*.pt
+*.pth
+
+# IDE
+.idea/
+.vscode/
+*.swp
